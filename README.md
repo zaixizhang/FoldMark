@@ -185,6 +185,7 @@ and ships its own `README.md` and `requirements.txt`.
 | [`chen_et_al_comparison/`](experiments_revision/chen_et_al_comparison) | FoldMark vs. sequence-level protein watermarking (Chen et al.) under a matched ProGen2 generation and evaluation pipeline; bit recovery accuracy and scTM across sequence lengths, with paired Wilcoxon signed-rank tests |
 | [`robustness_postprocessing/`](experiments_revision/robustness_postprocessing) | Watermark persistence under Amber relaxation, Rosetta FastRelax and NGK loop modeling, in protein–ligand and protein–antibody bound states |
 | [`user_tracing_codebook/`](experiments_revision/user_tracing_codebook) | Million-user 32-bit codebook from an extended BCH [32, 21, 6] construction, attribution under decoding errors, calibration of the decoder null, and an end-to-end encode → fold → detect → attribute round trip |
+| [`gated_user_tracing/`](experiments_revision/gated_user_tracing) | Revised million-user attribution with a presence gate followed by matching against registered 31-bit BCH(31,21,5) user codes. |
 | [`inverse_fold_refold/`](experiments_revision/inverse_fold_refold) | Watermark survival through ProteinMPNN inverse folding followed by clean re-folding with Protenix, ESMFold or AlphaFold3 |
 
 Two conventions hold throughout: statistical tests report the test used, n, the
